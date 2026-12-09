@@ -13,67 +13,74 @@
 </head>
 <body>
   <main class="container">
+    <div class="top-bar">
+      <label class="lang-switch" aria-label="Zmień język / Switch language">
+        <input type="checkbox" id="lang-toggle">
+        <span class="lang-label lang-pl">PL</span>
+        <span class="slider"></span>
+        <span class="lang-label lang-en">EN</span>
+      </label>
+    </div>
+
     <header class="header">
       <img src="logo.png" alt="Logo fotobudki IR" class="logo">
     </header>
 
     <section class="intro">
-      <p class="eyebrow">Fotografia IR</p>
+      <p class="eyebrow" data-i18n="eyebrow">Fotografia IR</p>
 
+      <h1 data-i18n-html="heading">Zobacz siebie<br><em>w podczerwieni.</em></h1>
 
-      <h1>Zobacz siebie<br><em>w podczerwieni.</em></h1>
-
-      <p class="description">
-        Nasza fotobudka powstała jako projekt studencki w ramach zajęć Intellectual Property and Entrepreneurship. 
+      <p class="description" data-i18n="description">
+        Nasza fotobudka powstała jako projekt studencki w ramach zajęć Intellectual Property and Entrepreneurship.
       </p>
     </section>
 
     <section class="details">
       <div class="detail-row">
-        <span class="label">Gdzie nas znaleźć</span>
-        <strong class="value">Parter, Budynek A, Wydział Fizyki UW</strong>
-      </div>
-
-     <div class="detail-row">
-        <span class="label">Kiedy</span>
-        <strong class="value">Poniedziałek 14.12.2026, Wtorek 15.12.2026</strong>
+        <span class="label" data-i18n="whereLabel">Gdzie nas znaleźć</span>
+        <strong class="value" data-i18n="whereValue">Parter, Budynek A, Wydział Fizyki UW</strong>
       </div>
 
       <div class="detail-row">
-        <span class="label">Godziny</span>
-        <strong class="value">11.00-15.00</strong>
+        <span class="label" data-i18n="whenLabel">Kiedy</span>
+        <strong class="value" data-i18n="whenValue">Poniedziałek 14.12.2026, Wtorek 15.12.2026</strong>
       </div>
 
+      <div class="detail-row">
+        <span class="label" data-i18n="hoursLabel">Godziny</span>
+        <strong class="value" data-i18n="hoursValue">11.00-15.00</strong>
+      </div>
     </section>
-    <section class="pricing">
-      <p class="eyebrow">Cennik</p>
 
-     <div class="price-row">
+    <section class="pricing">
+      <p class="eyebrow" data-i18n="pricingTitle">Cennik</p>
+
+      <div class="price-row">
         <div>
-          <strong class="value">1 zdjęcie</strong>
-          <span class="price-note">Pojedyncze zdjęcie w formacie 100mm x 148mm na wysokiej jakości papierze fotograficznym</span>
+          <strong class="value" data-i18n="item1Title">1 zdjęcie</strong>
+          <span class="price-note" data-i18n="item1Note">Pojedyncze zdjęcie w formacie 100mm x 148mm na wysokiej jakości papierze fotograficznym</span>
         </div>
-        <strong class="price">6 zł</strong>
+        <strong class="price" data-i18n="item1Price">6 zł</strong>
       </div>
 
       <div class="price-row">
         <div>
-          <strong class="value">3 zdjęcia</strong>
-          <span class="price-note">Pakiet 3 zdjęć w formacie 100mm x 148mm na wysokiej jakości papierze fotograficznym. Weź ze sobą znajomego i zapłaćcie mniej!</span>
+          <strong class="value" data-i18n="item2Title">3 zdjęcia</strong>
+          <span class="price-note" data-i18n="item2Note">Pakiet 3 zdjęć w formacie 100mm x 148mm na wysokiej jakości papierze fotograficznym. Weź ze sobą znajomego i zapłaćcie mniej!</span>
         </div>
-        <strong class="price">10 zł</strong>
+        <strong class="price" data-i18n="item2Price">10 zł</strong>
       </div>
 
-      <p class="payment-note">Płatność: gotówka lub BLIK na miejscu.</p>
+      <p class="payment-note" data-i18n="paymentNote">Płatność: gotówka lub BLIK na miejscu.</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <span>© <span id="year"></span> FLARE </span>
+    <span>© <span id="year"></span> FLARE</span>
     <span>FizBudka</span>
   </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
-
